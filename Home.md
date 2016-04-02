@@ -1,0 +1,1 @@
+I rip video game music for fun (and obviously so I can listen to it), which is usually harder than just opening the game files in an audio player. As often as not, I need to analyse the file formats, write programs to extract music, etc. hence this repo.
